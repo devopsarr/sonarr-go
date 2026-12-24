@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.4 (2026-12-24)
+
+## What's Changed
+* chore: edit changelog type to github by @devopsarr[bot] in https://github.com/devopsarr/sonarr-go/pull/102
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.28.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-go/pull/104
+* fix(deps): update openapitools/openapi-generator-cli docker tag to v7.29.0 by @devopsarr[bot] in https://github.com/devopsarr/sonarr-go/pull/105
+
+
+**Full Changelog**: https://github.com/devopsarr/sonarr-go/compare/v1.1.3...v1.1.4
+
 ## [1.1.3](https://github.com/devopsarr/sonarr-go/compare/v1.1.2...v1.1.3) (2026-11-10)
 
 
