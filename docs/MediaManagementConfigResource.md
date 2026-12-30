@@ -25,6 +25,7 @@ Name | Type | Description | Notes
 **ImportExtraFiles** | Pointer to **bool** |  | [optional] 
 **ExtraFileExtensions** | Pointer to **NullableString** |  | [optional] 
 **EnableMediaInfo** | Pointer to **bool** |  | [optional] 
+**UserRejectedExtensions** | Pointer to **NullableString** |  | [optional] 
 
 ## Methods
 
@@ -619,6 +620,42 @@ SetEnableMediaInfo sets EnableMediaInfo field to given value.
 `func (o *MediaManagementConfigResource) HasEnableMediaInfo() bool`
 
 HasEnableMediaInfo returns a boolean if a field has been set.
+
+### GetUserRejectedExtensions
+
+`func (o *MediaManagementConfigResource) GetUserRejectedExtensions() string`
+
+GetUserRejectedExtensions returns the UserRejectedExtensions field if non-nil, zero value otherwise.
+
+### GetUserRejectedExtensionsOk
+
+`func (o *MediaManagementConfigResource) GetUserRejectedExtensionsOk() (*string, bool)`
+
+GetUserRejectedExtensionsOk returns a tuple with the UserRejectedExtensions field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUserRejectedExtensions
+
+`func (o *MediaManagementConfigResource) SetUserRejectedExtensions(v string)`
+
+SetUserRejectedExtensions sets UserRejectedExtensions field to given value.
+
+### HasUserRejectedExtensions
+
+`func (o *MediaManagementConfigResource) HasUserRejectedExtensions() bool`
+
+HasUserRejectedExtensions returns a boolean if a field has been set.
+
+### SetUserRejectedExtensionsNil
+
+`func (o *MediaManagementConfigResource) SetUserRejectedExtensionsNil(b bool)`
+
+ SetUserRejectedExtensionsNil sets the value for UserRejectedExtensions to be an explicit nil
+
+### UnsetUserRejectedExtensions
+`func (o *MediaManagementConfigResource) UnsetUserRejectedExtensions()`
+
+UnsetUserRejectedExtensions ensures that no value is present for UserRejectedExtensions, not even an explicit nil
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
